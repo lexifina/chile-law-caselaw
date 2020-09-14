@@ -1,0 +1,167 @@
+# Tribunal Constitucional, Rol N° 9217 (Inaplicabilidad de Precepto Legal (Art. 93 N° 6 - INA)), 2020-09-14
+
+0000041
+CUARENTA Y UNO
+
+Santiago, catorce de septiembre de dos mil veinte.
+
+VISTOS
+Y CONSIDERANDO:
+1°. Que, con fecha 2 de septiembre de 2020, Gonzalo Patricio Pinto Díaz, ha
+presentado un requerimiento de inaplicabilidad por inconstitucionalidad respecto del
+artículo 1°, inciso segundo, de la Ley Nº 18.216, en el proceso penal RUC N°
+1901239240-3, RIT N° 11800-2019, seguido ante el Noveno Juzgado de Garantía de
+Santiago;
+2°. Que, la señora Presidenta del Tribunal Constitucional ordenó que se diera
+cuenta del requerimiento de autos ante la Segunda Sala;
+3°. Que, esta Magistratura Constitucional, en diversas oportunidades ha
+resuelto, conforme al mérito de cada caso particular, que si un requerimiento de
+inaplicabilidad adolece de vicios o defectos tales que hacen imposible que pueda
+prosperar, resulta inconducente que la Sala respectiva efectúe un examen previo de
+admisión a trámite, procediendo que la misma declare desde ya la inadmisibilidad de
+la acción deducida (así, entre otras, resolución de inadmisibilidad recaída en causa
+Rol N° 5410, c. 3°);
+4°. Que, para resolver acerca del pronunciamiento sobre la admisión a
+trámite, debe considerarse que, previamente, con fecha 21 de julio de 2020, fue
+resuelto requerimiento ante esta Magistratura en causa Rol N° 8957-20, y el día 28
+de enero del año en curso, inaplicabilidad en Rol N°8182-20, ambos procesos
+vinculados con causa RUC N° 1901239240-3, RIT N° 11800-2019, seguida ante el
+Noveno Juzgado de Garantía de Santiago, en que se solicitó se declarara la
+inaplicabilidad del artículo 1°, inciso segundo, de la Ley N° 18.216, y en la segunda
+mencionada, de la disposición contenida en el artículo 17 B, inciso segundo, de la Ley
+N° 17.798;
+5°. Que, la Segunda Sala de esta Magistratura resolvió declarar inadmisibles
+dichos requerimientos en los términos del artículo 84 N° 6 de la Ley N° 17.997,
+Orgánica Constitucional del Tribunal Constitucional;
+6°. Que, en la presente acción de inaplicabilidad se impugna, nuevamente, el
+artículo 1°, inciso segundo, de la Ley N° 18.216, para que incida en el proceso penal
+RUC N° 1901239240-3, RIT N° 11800-2019, seguido ante el Noveno Juzgado de
+Garantía de Santiago;
+7°. Que, no obstante lo anterior, el actor argumenta que esta tercera causa
+sería diferente de las anteriores. Explica el requirente a fojas 7, “[t]anto el objeto como
+los hechos de la formalización son distintas, de modo tal que la negación en el
+conocimiento no se encuentra justificada, principalmente por la mutabilidad de ellos
+hechos y la tipificación de los mismos, pasando de un delito de incendio a uno de
+0000042
+CUARENTA Y DOS
+
+lanzamiento de bomba molotov, cuestión que resulta trascendental para decidir sobre
+la concesión de una pena sustitutiva habida consideración de las actuales
+conversaciones con Ministerio Público en cuanto a optar a un juicio abreviado y de
+mantener irreprochable conducta anterior.”;
+8°. Que, así, el fundamento de la presente acción de inaplicabilidad guarda
+vinculación fáctica con las gestiones pendientes de causas Roles N°s 8957-20 y 8182-
+20-20, pero, el requirente señala que habría sido modificada la gestión en cuanto a
+los hechos de la imputación, lo que implicaría que el libelo actual no generaría la
+causal de inadmisibilidad ya anotada;
+9°. Que, lo anterior será desestimado. De la lectura atenta de la resolución de
+inadmisibilidad en Rol N° 8182-20, se tiene que la causal concurrente del artículo 84
+N° 6, de la Ley N° 17.997, Orgánica Constitucional de este Tribunal, fue decretada en
+razón de la argumentación abstracta del requerimiento, no vinculada con el caso
+concreto (así, c. 7°). Por tanto, fue la falta de fundamento plausible del requerimiento
+lo que llevó a su declaración de inadmisibilidad, analizada la argumentación;
+10°. Que, analizado este tercer requerimiento de inaplicabilidad, no satisface
+el estándar de plausibilidad exigido por la ley orgánica constitucional, en tanto las
+pretensiones ya han sido hechas valer previamente en la tramitación de una acción
+de inaplicabilidad resuelta, consistiendo, en estos autos, en una reiteración frente a
+una cuestión fallada, incluso considerando la alegación del actor en torno a la
+modificación en la imputación, dado que la alegación constitucional, a fojas 14 y
+siguientes, ya sido ya descartada en sentencia interlocutoria previa de
+inadmisibilidad. En tal sentido, el conflicto de constitucionalidad que se plantea
+coincide con el que en su oportunidad ya se resolvió, incurriendo en un vicio que le
+impide prosperar (así, resolución de inadmisibilidad en causa Rol N° 979, c. 5);
+11°. Que, conforme fuera fallado en resolución de inadmisibilidad recaída en
+causa Rol N° 5372, c. 17°, con un criterio asentado en causa Rol N° 5645, c. 15°, es
+dable señalar que la Ley N° 17.997, Orgánico Constitucional de esta Magistratura, no
+contempla mecanismos de impugnación frente a la resolución que se pronuncie
+declarando la inadmisibilidad de una acción de inaplicabilidad por
+inconstitucionalidad, de conformidad al tenor literal del artículo 84, inciso segundo,
+de la referida ley orgánica constitucional, cuestión que resulta del todo pertinente en
+la medida que un segundo pronunciamiento sobre un requerimiento ya deducido
+implicaría una revisión de lo decidido. Dicha cuestión encuentra fundamento en el
+criterio sostenido por este Tribunal en causas Roles N°s 1281, 1671, 1672, 1834, 2395,
+5085, 5136, 8555, 8899, entre otras;
+12°. Que, finalmente, la imposibilidad de recurrir en contra de lo resuelto por
+esta Magistratura no sólo encuentra sustento en el plano orgánico constitucional,
+según ya se ha expuesto, sino que también a nivel constitucional. Según lo dispone
+el artículo 94 inciso primero, de la Carta Fundamental, son improcedentes los
+recursos en contra de sus “resoluciones”, expresión que, bajo su sentido natural y
+obvio, abarca los pronunciamientos sobre admisibilidad. Así, manteniéndose el
+0000043
+CUARENTA Y TRES
+
+conflicto constitucional planteado en ambos requerimientos correlacionados, no
+resulta posible una revisión de lo ya decidido. En causa Rol N° 6372-19, se razonó en
+similar sentido: el requisito para proceder a rectificar una resolución es claro: debe
+constatarse un error por el Tribunal que hubiere influido en lo que éste, en derecho,
+resolvió, no siendo procedente como causal el eventual demérito que a alguna de las
+partes pudiere apreciar en la argumentación del Tribunal. Ello es, precisamente, lo
+que sucede en la especie;
+13°. Que, en consecuencia, debe concluirse que la acción constitucional
+deducida no puede prosperar, por lo que ella será declarada inadmisible al concurrir
+la causal de inadmisibilidad prevista en el numeral 6° del artículo 84 de la Ley
+Orgánica Constitucional de esta Magistratura, esto es, adolecer de falta de
+fundamento plausible.
+
+Y TENIENDO PRESENTE lo dispuesto en los artículos 6°, 7° y 93, inciso
+primero, N° 6°, e inciso undécimo, de la Constitución Política y en los artículos 84, N°
+6 y demás pertinentes de la Ley Nº 17.997, Orgánica Constitucional de esta
+Magistratura,
+
+SE DECLARA:
+Derechamente inadmisible el requerimiento deducido a fojas 1; a los
+otrosíes, estese a lo resuelto.
+
+Notifíquese. Archívese.
+Rol N° 9217-20-INA.
+
+Pronunciada por la Segunda Sala del Excmo. Tribunal Constitucional,
+integrada por su Presidenta, Ministra señora María Luisa Brahm Barril, y por sus
+Ministros señores Gonzalo García Pino, Cristián Letelier Aguilar, Nelson Pozo Silva y
+Miguel Ángel Fernández González.
+Firma la señora Presidenta de la Sala, y se certifica que los demás señores
+Ministros concurrieron al acuerdo de la presente resolución, pero no firman por no
+encontrarse en dependencias físicas de esta Magistratura, en cumplimiento de las
+medidas dispuestas ante la emergencia sanitaria existente en el país.
+Autoriza la Secretaria del Tribunal Constitucional, señora María Angélica
+Barriga Meza.
+
+María Luisa Firmado digitalmente por
+María Luisa Brahm Barril
+
+María Firmado digitalmente
+por María Angélica
+Brahm Barril Fecha: 2020.09.14
+16:12:08 -03'00'
+
+Angélica Barriga Meza
+Fecha: 2020.09.14
+Barriga Meza 18:16:29 -03'00'
+0000044
+CUARENTA Y CUATRO
+
+Notificaciones TC (OFS)
+
+De: tribunalconstitucional.cl <seguimiento@tcchile.cl>
+Enviado el: martes, 15 de septiembre de 2020 12:59
+Para: gabriel.rvieytes@gmail.com
+Asunto: Comunica Resolución -Rol 9217-20
+Datos adjuntos: 37255_1.pdf
+
+Señor Gabriel Felipe Ramos Vieytes, por el requirente:
+Comunico y remito adjunto resolución dictada por la Segunda Sala de
+esta Magistratura en el proceso Rol N° 9217-20- INA, sobre
+requerimiento de inaplicabilidad por inconstitucionalidad presentado
+por Gonzalo Patricio Pinto Díaz respecto del artículo 1°, inciso
+segundo, de la Ley Nº 18.216, en el proceso penal RUC N°
+1901239240-3, RIT N° 11800-2019, seguido ante el Noveno Juzgado
+de Garantía de Santiago.
+Atentamente,
+
+Secretaria Abogada
+
+secretaria@tcchile.cl
+Tribunal Constitucional
+Huérfanos 1234, Santiago - Chile
+
+1
