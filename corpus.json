@@ -1,0 +1,11 @@
+{
+  "path": "chile/national/caselaw",
+  "name": "Chile: case law",
+  "language": "es",
+  "kind": "judgments",
+  "history": "decided",
+  "in_force_trailer": "Decided",
+  "corpus": "cl/national/caselaw",
+  "coverage": "14,883 decisions of Chilean courts (Tribunal Constitucional, TDLC, Tribunales Ambientales, Corte Suprema rulings they publish), one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}

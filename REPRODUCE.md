@@ -1,0 +1,1 @@
+Built by Lexifina's clcaselaw scripts: build.py takes the court records collected from each court's own publication (Tribunal Constitucional buscador, tdlc.cl, tribunalambiental.cl, 3ta.cl), leaves out protected cases, and writes one file and one commit per decision in decision-date order.
